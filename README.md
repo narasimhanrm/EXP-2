@@ -1,8 +1,8 @@
 ## EXPERIMENT NO. 2 – OCC AND LOAD CHARACTERISTICS OF D.C. SHUNT GENERATOR
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** | NARASIMHANF RM | **Reg. No.:** | 26019371 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** | 04-12-2026 | **Batch / Section:** | 26ODJ166 |
 
 ---
 
@@ -56,7 +56,8 @@ To conduct the open circuit and load test on a D.C. shunt generator and to obtai
 
 ## CIRCUIT DIAGRAM
 
-*[ Insert the circuit diagram here ]*
+<img width="1293" height="761" alt="image" src="img01.jpeg" />
+<img width="1293" height="761" alt="image" src="img02.jpeg" />
 
 **Figure 1:** Circuit diagram for OCC and load test of D.C. shunt generator
 
@@ -84,12 +85,12 @@ Perform the open circuit test and the load test in the Virtual Lab (IIT Roorkee)
 
 ### A. Open circuit test
 
-<img width="1280" height="1028" alt="image" src="https://github.com/user-attachments/assets/0371e645-aac1-4b28-8be7-44410493c282" />
+
 <img width="503" height="492" alt="image" src="https://github.com/user-attachments/assets/af7a7db6-530f-4cc3-be9e-afcd7f2e7813" />
 
 
 ### B. Load test
-<img width="1151" height="615" alt="image" src="https://github.com/user-attachments/assets/da280cc6-fdee-4bbb-9eaa-d66487291e73" />
+
 <img width="502" height="482" alt="image" src="https://github.com/user-attachments/assets/50bb09b7-0b9f-4b58-b101-ea5478b340f2" />
 
 
@@ -103,14 +104,14 @@ Eg – generated EMF (V); VL – terminal (load) voltage (V); Ia – armature cu
 
 ### A. Open circuit characteristics (If vs Eg)
 
-<img width="1280" height="872" alt="image" src="https://github.com/user-attachments/assets/92fbb626-7a7e-4bb0-8ea4-2acd7708de31" />
+<img width="1280" height="872" alt="image" src="image_a7346a15.jpg" />
 
 
 **Figure 4:** Open circuit characteristics
 
 ### B. Load characteristics (IL vs VL)
 
-<img width="600" height="1265" alt="image" src="https://github.com/user-attachments/assets/44638718-2f0f-4568-a0e1-30f03dcd601b" />
+<img width="1300" height="900" alt="image" src="img03.jpeg" />
 
 
 **Figure 5:** Load characteristics
